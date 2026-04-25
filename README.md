@@ -1,4 +1,4 @@
-# Theme 2 OOP - Bug Tracker Pro
+# OOP - Bug Tracker Pro
 
 ## Package and Class Organization
 
